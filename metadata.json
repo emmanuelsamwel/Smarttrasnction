@@ -1,0 +1,6 @@
+{
+  "name": "Smart Financial SMS Monitor",
+  "description": "Automatically track and analyze financial transactions by intelligently processing SMS messages from mobile money services.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
